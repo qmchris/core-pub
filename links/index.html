@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark light" />
+<meta name="theme-color" content="#05070C" media="(prefers-color-scheme: dark)" />
+<meta name="theme-color" content="#F2F4F8" media="(prefers-color-scheme: light)" />
+<title>Core – by chris.fi</title>
+<meta name="description" content="Core für iPhone und Android: Training, Wasser, Supplements und Ziele in einer App. Gratis, ohne Konto, ohne Werbung." />
+<link rel="canonical" href="https://qmchris.github.io/core-pub/links/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Core – by chris.fi" />
+<meta property="og:description" content="Training, Wasser, Supplements und Ziele in einer App. Gratis für iPhone und Android." />
+<meta property="og:url" content="https://qmchris.github.io/core-pub/links/" />
+<meta property="og:image" content="https://qmchris.github.io/core-pub/assets/icon.png" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" type="image/png" href="../assets/icon.png" />
+<link rel="apple-touch-icon" href="../assets/icon.png" />
+<style>
+  /* Farben und Radien wie in der App (lib/theme.ts) */
+  :root {
+    --bg: #F2F4F8; --card: #FFFFFF; --border: #E3E6EC;
+    --text: #0B1220; --text2: #465163; --muted: #5F6B7D;
+    --blue: #0A66F0; --green: #0B7A4F; --violet: #6447F0; --amber: #9A5B00; --cyan: #06768F;
+    --glow1: rgba(10,102,240,.10); --glow2: rgba(11,122,79,.08);
+    --shadow: 0 1px 2px rgba(11,18,32,.04), 0 8px 28px rgba(11,18,32,.07);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #05070C; --card: #0E121A; --border: #1E2430;
+      --text: #F3F5F9; --text2: #A7B0BF; --muted: #8590A0;
+      --blue: #4C9DFF; --green: #3DDC97; --violet: #A98CFF; --amber: #FFB547; --cyan: #38D3F0;
+      --glow1: rgba(76,157,255,.16); --glow2: rgba(61,220,151,.10);
+      --shadow: 0 1px 2px rgba(0,0,0,.3), 0 10px 32px rgba(0,0,0,.35);
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    min-height: 100vh; min-height: 100dvh;
+    background: var(--bg);
+    background-image:
+      radial-gradient(640px 420px at 50% -120px, var(--glow1), transparent 70%),
+      radial-gradient(560px 380px at 50% 110%, var(--glow2), transparent 70%);
+    color: var(--text);
+    font: 16px/1.45 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased; -webkit-text-size-adjust: 100%;
+  }
+  main {
+    max-width: 460px; margin: 0 auto;
+    padding: max(40px, env(safe-area-inset-top)) 16px max(32px, env(safe-area-inset-bottom));
+  }
+  .head { text-align: center; margin-bottom: 28px; }
+  .icon {
+    width: 96px; height: 96px; border-radius: 22px; display: block; margin: 0 auto 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.28), 0 0 0 1px var(--border);
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.15; letter-spacing: -.02em; font-weight: 750; }
+  .by { color: var(--muted); font-size: 15px; margin-top: 2px; }
+  .lead { color: var(--text2); margin: 14px auto 0; max-width: 340px; text-wrap: balance; }
+  .pill {
+    display: inline-flex; align-items: center; gap: 7px; margin-top: 14px;
+    padding: 6px 12px; border-radius: 999px; font-size: 13px; font-weight: 600;
+    color: var(--green); background: color-mix(in srgb, var(--green) 16%, transparent);
+  }
+  .pill::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+  svg { fill: currentColor; }
+  .tile {
+    flex: none; width: 48px; height: 48px; border-radius: 14px;
+    display: grid; place-items: center;
+  }
+  .tile svg { width: 26px; height: 26px; }
+  .tile-sm { width: 36px; height: 36px; border-radius: 10px; }
+  .tile-sm svg { width: 20px; height: 20px; }
+  .tile-blue { color: var(--blue); background: color-mix(in srgb, var(--blue) 16%, transparent); }
+  .tile-green { color: var(--green); background: color-mix(in srgb, var(--green) 16%, transparent); }
+  .tile-violet { color: var(--violet); background: color-mix(in srgb, var(--violet) 16%, transparent); }
+  .tile-amber { color: var(--amber); background: color-mix(in srgb, var(--amber) 16%, transparent); }
+  .tile-cyan { color: var(--cyan); background: color-mix(in srgb, var(--cyan) 16%, transparent); }
+  .txt { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+  .chev { flex: none; width: 18px; height: 18px; color: var(--muted); }
+  .store {
+    display: flex; align-items: center; gap: 14px; min-height: 76px;
+    padding: 14px 16px; margin: 0 0 12px; border-radius: 24px;
+    background: var(--card); border: 1px solid var(--border); box-shadow: var(--shadow);
+    color: inherit; text-decoration: none;
+    transition: transform .15s ease, border-color .15s ease;
+  }
+  .store .sub { font-size: 13px; color: var(--muted); }
+  .store .title { font-size: 19px; font-weight: 700; letter-spacing: -.01em; }
+  .label {
+    margin: 26px 4px 8px; font-size: 12px; font-weight: 700; letter-spacing: .08em;
+    text-transform: uppercase; color: var(--muted);
+  }
+  .group {
+    background: var(--card); border: 1px solid var(--border); border-radius: 24px;
+    box-shadow: var(--shadow); overflow: hidden;
+  }
+  .row {
+    display: flex; align-items: center; gap: 14px; min-height: 60px;
+    padding: 10px 16px; color: inherit; text-decoration: none;
+  }
+  .row + .row { border-top: 1px solid var(--border); }
+  .row .title { font-weight: 600; }
+  .row .sub { font-size: 13px; color: var(--muted); }
+  a:hover .chev { color: var(--text); }
+  .store:hover { border-color: color-mix(in srgb, var(--blue) 45%, var(--border)); }
+  .store:active, .row:active { transform: scale(.985); }
+  a:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; border-radius: 24px; }
+  footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 28px; }
+  @media (prefers-reduced-motion: reduce) { .store, .row { transition: none; } .store:active, .row:active { transform: none; } }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-logo-apple" viewBox="0 -454 512 525"><path d="M326 -413Q334 -415 337 -416L340 -416L341 -410Q343 -389 332 -365Q321 -341 300 -325.5Q279 -310 256 -308L249 -308L249 -312Q248 -321 250 -332Q255 -361 276 -383.5Q297 -406 326 -413ZM161 -309Q161 -309 161 -309Q168 -311 181 -310Q198 -310 226 -300Q251 -292 263.5 -292Q276 -292 299 -300Q313 -305 322 -307.5Q331 -310 348 -310Q365 -310 371 -308Q393 -302 412 -288Q416 -285 425 -276Q434 -267 434 -266Q434 -266 427 -261Q390 -236 385 -191Q382 -162 395 -135Q410 -104 441 -90Q441 -90 448 -87L445 -80Q432 -52 413 -24Q377 28 346 31Q330 33 307 23Q281 11 255 14Q240 15 220 23Q200 32 188 32Q155 32 122 -12Q85 -61 71 -118Q53 -194 79 -245Q91 -269 114 -287Q137 -305 161 -309Z"/></symbol>
+  <symbol id="i-logo-google-playstore" viewBox="0 -454 512 525"><path d="M87 -416Q88 -416 215.5 -346Q343 -276 344 -274Q345 -274 343.5 -272.5Q342 -271 338.5 -267.5Q335 -264 329.5 -258.5Q324 -253 315 -245L285 -216L184 -313Q83 -410 83 -412Q83 -414 84 -415Q85 -416 87 -416ZM49.0 -391.5Q48 -390 49 -391.5Q50 -393 52 -393Q54 -393 156.5 -293Q259 -193 259 -192Q259 -191 156.5 -91Q54 9 52 9Q50 9 49 7.5Q48 6 49.0 -391.5ZM456 -212Q464 -204 464 -192Q464 -180 456 -172Q451 -168 415 -148Q379 -128 378 -128Q378 -128 344.5 -159.5Q311 -191 311 -192Q311 -193 344 -224.5Q377 -256 378.5 -255.5Q380 -255 415.5 -235.5Q451 -216 456 -212ZM184 -71Q184 -71 184 -71L285 -168L315 -139Q345 -111 345 -110Q346 -108 95 28Q87 32 85 31Q83 30 83 28Q83 26 100 9.5Q117 -7 184 -71Z"/></symbol>
+  <symbol id="i-chevron-forward" viewBox="0 -454 512 525"><path d="M179 -359Q179 -359 179 -359Q187 -361 195 -357Q198 -356 273 -281Q335 -220 343.5 -210Q352 -200 352 -192Q352 -184 343.5 -174Q335 -164 273 -103Q213 -43 203 -34Q193 -25 186 -24Q177 -23 169.5 -29Q162 -35 161 -44Q159 -52 163 -59Q164 -62 229 -127Q229 -127 294 -192L229 -257Q164 -322 163 -325Q159 -332 161 -340Q163 -356 179 -359Z"/></symbol>
+  <symbol id="i-shield-checkmark-outline" viewBox="0 -454 512 525"><path d="M233 -407Q251 -415 255.5 -415.5Q260 -416 279 -407Q328 -386 363 -375Q398 -364 451 -354Q468 -351 471 -349Q477 -346 479 -338Q480 -334 480 -310Q480 -286 479 -275Q472 -190 433 -122Q419 -98 401 -76Q379 -48 352 -25Q314 6 274 25Q261 32 256 32Q251 32 238 25Q198 6 160 -25Q133 -48 111 -76Q93 -98 79 -122Q40 -190 33 -275Q32 -286 32 -310Q32 -334 33 -338Q35 -346 41 -349Q44 -351 61 -354Q151 -371 233 -407ZM270 -376Q256 -382 255.5 -382Q255 -382 242 -376Q167 -343 81 -326Q65 -322 64.5 -321Q64 -320 64.5 -299.5Q65 -279 66 -268Q74 -192 112 -130Q135 -92 171.5 -58.5Q208 -25 248 -5L256 -1L264 -5Q291 -19 319 -40Q430 -126 445 -264Q447 -279 447.5 -299.5Q448 -320 447 -321Q447 -322 431 -326Q347 -342 270 -376ZM329 -286Q329 -286 329 -286Q331 -287 336 -287.5Q341 -288 343 -286Q348 -284 351 -278Q354 -272 350 -265Q349 -262 292 -197Q248 -146 239.5 -137Q231 -128 226 -128Q221 -128 216 -131.5Q211 -135 191 -155Q165 -180 163 -183Q159 -189 161 -196.5Q163 -204 170 -207Q178 -210 185 -206Q187 -204 206 -185Q206 -185 224 -167L275 -226Q326 -285 329 -286Z"/></symbol>
+  <symbol id="i-document-text-outline" viewBox="0 -454 512 525"><path d="M192 -416Q241 -416 249.5 -415Q258 -414 266 -410Q272 -407 348 -331Q424 -255 426 -249Q431 -241 431.5 -228Q432 -215 432 -128Q432 -23 430 -16.5Q428 -10 424.5 -2.5Q421 5 413 13Q405 21 397 25Q386 31 372 31.5Q358 32 256 32Q154 32 140 31.5Q126 31 115 25Q107 21 99 13Q91 5 87.5 -2.5Q84 -10 82 -16.5Q80 -23 80 -192Q80 -361 82 -367.5Q84 -374 87.5 -381.5Q91 -389 99 -397Q107 -405 115 -409Q123 -413 128.5 -414Q134 -415 192 -416ZM240 -327L240 -384L190 -384Q140 -384 136 -383Q116 -378 113 -357Q112 -351 112 -192Q112 -33 113 -27Q115 -10 131 -3L136 0L256 0L376 0L382 -3Q397 -11 399 -27Q400 -33 400 -128L400 -223L340 -224Q279 -224 275 -226Q262 -230 252.5 -240.5Q243 -251 241 -264Q240 -269 240 -327ZM331 -256L377 -256L325 -309L272 -361L272 -314L273 -267L275 -263Q277 -260 281 -258Q285 -256 331 -256ZM169 -174Q172 -176 257 -176L342 -175L345 -173Q350 -169 351 -163Q354 -150 342 -145Q340 -144 256 -144Q172 -144 170 -145Q160 -149 160 -160Q160 -170 169 -174ZM169 -95Q169 -95 169 -95Q171 -96 256 -96Q341 -96 343 -94Q350 -91 351 -85Q352 -82 352 -81Q354 -76 348 -69Q346 -67 342.5 -65.5Q339 -64 256 -64Q173 -64 169 -66Q163 -69 161 -76Q158 -88 169 -95Z"/></symbol>
+  <symbol id="i-business-outline" viewBox="0 -454 512 525"><path d="M68 -430Q73 -432 175 -432Q277 -432 281 -431Q293 -429 303.5 -420Q314 -411 318 -399Q320 -394 320 -333L320 -272L380 -272Q441 -272 445 -270Q470 -262 478 -237Q480 -233 480 -101.5Q480 30 480 35Q478 44 470 47Q467 48 256 48Q45 48 42 47Q35 44 33 37Q32 35 32 -179L32 -392L34 -399Q43 -424 68 -430ZM280 -398L276 -400L177 -400Q79 -400 78 -400Q77 -400 75 -399Q69 -398 66 -390Q64 -387 64 -185L64 16L112 16L159 16L160 -10Q160 -32 161 -36.5Q162 -41 167 -45Q170 -47 176 -47Q186 -47 190 -39Q192 -35 192 -10L192 16L240 16L288 16L288 -186L288 -388L286 -392Q284 -395 280 -398ZM90 -366Q98 -370 105 -365.5Q112 -361 112 -352Q112 -345 107.5 -340.5Q103 -336 96 -336Q89 -336 84.5 -340.5Q80 -345 80 -352Q80 -362 90 -366ZM169 -366Q174 -369 180 -367Q186 -365 189 -361Q198 -347 184 -339Q175 -333 166.5 -339.5Q158 -346 161 -356Q163 -363 169 -366ZM250 -367Q256 -369 262 -367Q272 -363 272 -352Q272 -344 265 -339Q260 -335 252 -337Q248 -337 244 -342Q240 -347 240 -352Q240 -362 250 -367ZM89 -286Q98 -291 105 -285Q117 -275 109 -264Q105 -256 96 -256Q87 -256 83 -264Q80 -268 80.5 -273Q81 -278 83.5 -281.5Q86 -285 89 -286ZM169 -286Q172 -288 177 -287.5Q182 -287 186 -285Q194 -278 191 -268Q188 -258 178 -256Q164 -255 160 -268Q160 -272 160 -273Q160 -274 161 -277Q162 -283 169 -286ZM248 -285Q254 -289 260.5 -287Q267 -285 270 -279Q273 -272 271 -266Q264 -251 250 -258Q241 -262 240.5 -271Q240 -280 248 -285ZM441 -237L437 -239L379 -240L320 -240L320 -217L321 -198Q326 -208 336 -208Q345 -208 349.5 -200Q354 -192 350 -184Q346 -178 339 -176Q327 -173 322 -186Q320 -188 320 -185Q320 -181 320 -152Q320 -115 321 -117Q322 -121 327 -124.5Q332 -128 336 -128Q344 -128 348 -122Q353 -115 352 -111Q352 -110 351 -107Q350 -101 344 -98Q338 -95 331 -97Q324 -99 322 -105Q320 -108 320 -104Q320 -100 320 -72L320 -35L322 -39Q327 -49 338 -47.5Q349 -46 351.5 -36Q354 -26 345 -19Q342 -17 336 -17Q326 -17 322 -25L320 -29L320 -6L320 16L384 16L448 16L448 -106L448 -227L446 -231Q444 -235 441 -237ZM94 -208Q98 -209 103.5 -205.5Q109 -202 111 -197Q114 -190 109 -183Q104 -176 96 -176Q85 -176 81 -186Q79 -192 81 -198Q84 -206 91 -207Q93 -208 94 -208ZM173 -207Q177 -208 180 -207Q192 -204 192 -192Q192 -185 186 -180Q178 -173 169 -177.5Q160 -182 160 -192Q160 -204 173 -207ZM252.0 -207.5Q243 -205 252 -207.5Q261 -210 267.5 -203.5Q274 -197 271.5 -188Q269 -179 260 -176.5Q251 -174 244.5 -180.5Q238 -187 252.0 -207.5ZM402 -208Q410 -206 414 -198.5Q418 -191 414 -184Q410 -178 403 -176.5Q396 -175 390 -180Q384 -185 384 -192Q384 -197 387.5 -201.5Q391 -206 395 -207Q397 -208 398 -208Q399 -208 402 -208ZM89 -126Q95 -129 101.5 -127Q108 -125 110 -119Q114 -109 108 -101.5Q102 -94 92 -97Q81 -100 80 -110.5Q79 -121 89 -126ZM169 -126Q176 -129 182 -126Q190 -123 191.5 -115Q193 -107 187 -101Q180 -94 175 -96Q174 -96 171 -97Q165 -98 162 -104Q159 -110 161 -117Q163 -124 169 -126ZM250 -126Q253 -128 256 -128Q263 -128 268 -122Q273 -116 271 -109Q269 -101 262.5 -97.5Q256 -94 249 -98Q240 -102 240.5 -112Q241 -122 250 -126ZM394 -126Q400 -129 407 -126Q413 -124 415 -117Q417 -110 414 -104Q411 -98 405 -97Q402 -96 401 -96Q396 -94 389 -101Q383 -107 384.5 -115Q386 -123 394 -126ZM90 -46Q98 -50 105 -45.5Q112 -41 112 -32Q112 -25 107.5 -20.5Q103 -16 96 -16Q89 -16 84.5 -20.5Q80 -25 80 -32Q80 -42 90 -46ZM250 -47Q256 -49 262 -47Q272 -43 272 -32Q272 -24 265 -19Q260 -15 252 -17Q248 -17 244 -22Q240 -27 240 -32Q240 -42 250 -47ZM393 -46Q393 -46 393 -46Q400 -49 406.5 -46Q413 -43 415 -36Q418 -26 410 -19.5Q402 -13 393 -18Q384 -22 384 -32Q384 -42 393 -46Z"/></symbol>
+  <symbol id="i-globe-outline" viewBox="0 -454 512 525"><path d="M248 -416Q269 -418 300 -412Q355 -401 399 -364.5Q443 -328 464 -276Q491 -207 472.5 -135.5Q454 -64 397 -18Q329 36 244 31.5Q159 27 98 -34Q38 -94 32 -179Q29 -241 58 -296Q79 -337 115 -366Q150 -395 193 -407Q215 -413 248 -416ZM239 -304Q240 -304 240 -342L239 -380L235 -378Q216 -369 201 -345Q183 -319 185 -315Q186 -312 214 -307Q238 -303 239 -304ZM287 -372Q281 -376 277 -378L272 -381L272 -342Q272 -304 273 -304Q280 -304 300 -308Q326 -313 327 -315Q329 -319 311 -345Q300 -363 287 -372ZM171 -358Q172 -360 173 -362Q174 -364 174.5 -365Q175 -366 175 -366Q175 -366 166 -361Q151 -353 138 -344L133 -339L137 -337Q153 -327 154 -328Q154 -328 159.5 -339Q165 -350 171 -358ZM346 -361Q337 -366 337 -366Q337 -366 337.5 -365Q338 -364 339 -362Q340 -360 341 -358Q347 -350 352.5 -339Q358 -328 358 -328Q359 -327 375 -337L379 -339L374 -344Q361 -354 346 -361ZM116 -312Q111 -315 110.5 -315.5Q110 -316 105 -310Q79 -278 70 -238Q65 -218 65 -210Q65 -208 96 -208L128 -208L129 -222Q131 -255 140 -287Q143 -298 142 -298Q138 -298 116 -312ZM417 -297Q411 -306 406 -311L402 -316L396 -313Q374 -298 370 -298Q369 -298 372 -287Q381 -255 383 -222L384 -208L416 -208Q447 -208 447 -210Q447 -218 442 -238Q435 -270 417 -297ZM180 -282Q175 -284 174 -285Q173 -285 172.5 -283.5Q172 -282 170 -277Q163 -249 161 -222Q160 -215 160 -212L159 -208L200 -208L240 -208L240 -240L240 -272L232 -273Q206 -274 180 -282ZM342 -277Q339 -285 338.5 -285Q338 -285 334 -283Q309 -275 280 -273L272 -272L272 -240L272 -208L312 -208L353 -208L352 -212Q352 -215 351 -222Q349 -249 342 -277ZM129 -162L128 -176L96 -176Q65 -176 65 -174Q65 -166 70 -146Q80 -105 106 -73L110 -68L118 -73Q125 -78 133.5 -82Q142 -86 142.5 -86.5Q143 -87 140 -97Q131 -129 129 -162ZM240 -144L240 -176L200 -176L159 -176L160 -172Q160 -169 161 -162Q163 -135 170 -107Q172 -102 172.5 -100.5Q173 -99 174 -99Q183 -103 205 -107.5Q227 -112 236 -112L240 -112L240 -144ZM352 -172L353 -176L312 -176L272 -176L272 -144L272 -112L276 -112Q285 -112 307 -107.5Q329 -103 338 -99Q339 -99 339.5 -100.5Q340 -102 342 -107Q349 -135 351 -162Q352 -169 352 -172ZM447 -174Q447 -176 416 -176L384 -176L383 -162Q381 -130 372 -98Q369 -87 369.5 -86.5Q370 -86 378.5 -82Q387 -78 394 -73L402 -68L406 -73Q432 -105 442 -146Q447 -166 447 -174ZM240 -42Q240 -53 240 -60.5Q240 -68 239.5 -72.5Q239 -77 239 -78.5Q239 -80 239 -80Q223 -79 204 -75Q185 -71 185 -69Q183 -65 201 -39Q217 -15 235 -6L240 -3L240 -42ZM283 -79Q277 -79 275 -80L272 -80L272 -42L272 -3L277 -6Q295 -15 311 -39Q329 -65 327 -69Q327 -70 310 -74Q293 -78 283 -79ZM154 -56Q153 -56 143.5 -50.5Q134 -45 134 -44Q134 -41 156 -28Q173 -18 175 -18Q175 -18 174.5 -19Q174 -20 173 -22Q172 -24 171 -26Q165 -34 159.5 -45Q154 -56 154 -56ZM366 -52Q366 -52 366 -52Q359 -56 358.5 -56Q358 -56 352.5 -45.5Q347 -35 342 -27Q340 -24 339 -22Q338 -20 337.5 -19Q337 -18 337 -18Q337 -18 346 -23Q365 -32 375 -42Q375 -42 378 -44L376 -46Q374 -48 366 -52Z"/></symbol>
+</svg>
+<main>
+  <header class="head">
+    <img class="icon" src="../assets/icon.png" alt="Core App-Symbol" width="96" height="96" />
+    <h1>Core</h1>
+    <div class="by">by chris.fi</div>
+    <p class="lead">Training, Wasser, Supplements und Ziele – in einer App. Ohne Konto, ohne Werbung, deine Daten bleiben bei dir.</p>
+    <span class="pill">Gratis für iPhone &amp; Android</span>
+  </header>
+
+  <nav aria-label="App herunterladen">
+    <a class="store" href="https://apps.apple.com/at/app/core-by-chris-fi/id6770059493" aria-label="Core im App Store laden (iPhone)">
+      <span class="tile tile-blue"><svg aria-hidden="true"><use href="#i-logo-apple"/></svg></span>
+      <span class="txt"><span class="sub">Für iPhone laden im</span><span class="title">App Store</span></span>
+      <svg class="chev" aria-hidden="true"><use href="#i-chevron-forward"/></svg>
+    </a>
+    <a class="store" href="https://play.google.com/store/apps/details?id=com.chrisfi.core" aria-label="Core bei Google Play laden (Android)">
+      <span class="tile tile-green"><svg aria-hidden="true"><use href="#i-logo-google-playstore"/></svg></span>
+      <span class="txt"><span class="sub">Für Android laden bei</span><span class="title">Google Play</span></span>
+      <svg class="chev" aria-hidden="true"><use href="#i-chevron-forward"/></svg>
+    </a>
+  </nav>
+
+  <div class="label" id="rechtliches">Rechtliches</div>
+  <nav class="group" aria-labelledby="rechtliches">
+      <a class="row" href="../privacy/">
+        <span class="tile tile-sm tile-green"><svg aria-hidden="true"><use href="#i-shield-checkmark-outline"/></svg></span>
+        <span class="txt"><span class="title">Datenschutzerklärung</span><span class="sub">Was Core speichert – und was nicht</span></span>
+        <svg class="chev" aria-hidden="true"><use href="#i-chevron-forward"/></svg>
+      </a>
+      <a class="row" href="../terms/">
+        <span class="tile tile-sm tile-violet"><svg aria-hidden="true"><use href="#i-document-text-outline"/></svg></span>
+        <span class="txt"><span class="title">Nutzungsbedingungen</span><span class="sub">Regeln für die Nutzung der App</span></span>
+        <svg class="chev" aria-hidden="true"><use href="#i-chevron-forward"/></svg>
+      </a>
+      <a class="row" href="../impressum/">
+        <span class="tile tile-sm tile-amber"><svg aria-hidden="true"><use href="#i-business-outline"/></svg></span>
+        <span class="txt"><span class="title">Impressum</span><span class="sub">Offenlegung nach § 5 ECG</span></span>
+        <svg class="chev" aria-hidden="true"><use href="#i-chevron-forward"/></svg>
+      </a>
+  </nav>
+
+  <div class="label" id="mehr">Mehr</div>
+  <nav class="group" aria-labelledby="mehr">
+      <a class="row" href="../">
+        <span class="tile tile-sm tile-cyan"><svg aria-hidden="true"><use href="#i-globe-outline"/></svg></span>
+        <span class="txt"><span class="title">Über Core</span><span class="sub">Was die App kann</span></span>
+        <svg class="chev" aria-hidden="true"><use href="#i-chevron-forward"/></svg>
+      </a>
+  </nav>
+
+  <footer>Christoph Fischer · Steyr, Österreich</footer>
+</main>
+</body>
+</html>

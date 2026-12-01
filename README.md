@@ -7,6 +7,7 @@ Legal pages and public web presence for the **Core** app for iOS and Android
 
 - Datenschutzerklärung – privacy/index.html
 - Nutzungsbedingungen – terms/index.html
+- Link-Seite für die Instagram-Bio (App Store, Google Play, Rechtliches) – links/index.html
 
 ## Hosting
 
@@ -14,6 +15,7 @@ Served via **GitHub Pages** from the main branch root.
 
 - Privacy Policy URL: https://qmchris.github.io/core-pub/privacy/
 - Terms of Use URL: https://qmchris.github.io/core-pub/terms/
+- Bio-Link: https://qmchris.github.io/core-pub/links/
 
 ## Contact
 
