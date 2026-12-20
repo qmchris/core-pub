@@ -13,9 +13,9 @@ Legal pages and public web presence for the **Core** app for iOS and Android
 
 Served via **GitHub Pages** from the main branch root.
 
-- Privacy Policy URL: https://qmchris.github.io/core-pub/privacy/
-- Terms of Use URL: https://qmchris.github.io/core-pub/terms/
-- Bio-Link: https://qmchris.github.io/core-pub/links/
+- Privacy Policy URL: https://core-app.chrisfi.at/privacy/
+- Terms of Use URL: https://core-app.chrisfi.at/terms/
+- Bio-Link: https://core-app.chrisfi.at/links/
 
 ## Contact
 
