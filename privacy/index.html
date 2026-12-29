@@ -30,7 +30,7 @@
 
   <div class="card">
     <h2>Kurzfassung</h2>
-    <p>Core ist eine lokal arbeitende App. Alle Daten, die du eingibst – Trainings, Wasser, Supplements, Ziele – werden ausschließlich auf deinem Gerät gespeichert. Es gibt kein Konto, kein Tracking deiner App-Nutzung, keine Werbung.</p>
+    <p>Core ist eine lokal arbeitende App. Alle Daten, die du eingibst – Trainings, Wasser, Supplements, Ziele – und alle Werte, die Core mit deiner Erlaubnis aus Apple Health, Health Connect oder von einem Pulsmesser übernimmt, werden ausschließlich auf deinem Gerät gespeichert. Es gibt kein Konto, kein Tracking deiner App-Nutzung, keine Werbung.</p>
     <p>Eine einzige Drittanbieter-Komponente ist eingebunden: die Karten-Ansicht auf Android nutzt das Maps SDK von Google, um GPS-Tracks darzustellen. Beim Anzeigen einer Karte werden Karten-Tiles von Google-Servern geladen – Details unter Punkt 7. Auf iOS kommt Apple Maps zum Einsatz; auch hier verlässt nichts deine eigenen Daten das Gerät.</p>
     <p>Was nicht hochgeladen wird, kann auch nicht geleakt werden. So einfach.</p>
   </div>
@@ -54,7 +54,7 @@
 
   <div class="card">
     <h2>2. Welche Daten verarbeitet werden</h2>
-    <p>Core verarbeitet ausschließlich Daten, die du selbst eingibst, und ausschließlich auf deinem Gerät. Dazu zählen je nach Nutzung:</p>
+    <p>Core verarbeitet Daten, die du selbst eingibst oder aufzeichnest, und – nur wenn du es einschaltest – Gesundheits- und Fitnessdaten aus Apple Health (iOS) bzw. Health Connect (Android) sowie von einem verbundenen Pulsmesser. Die Verarbeitung findet ausschließlich auf deinem Gerät statt. Dazu zählen je nach Nutzung:</p>
     <ul>
       <li><strong>Trainingsdaten</strong> – Übungen, Sätze, Wiederholungen, Gewichte, Trainingspläne, Verlaufseinträge.</li>
       <li><strong>Hydration</strong> – getrunkene Mengen, Tagesziel, Erinnerungs-Einstellungen.</li>
@@ -62,8 +62,19 @@
       <li><strong>Ziele</strong> – Bezeichnung, Zielwerte, Fortschrittseinträge.</li>
       <li><strong>App-Einstellungen</strong> – z. B. Vorname für die persönliche Begrüßung, Theme-Wahl, Erinnerungs-Konfigurationen.</li>
       <li><strong>Standort (GPS)</strong> – nur wenn du eine Aktivität mit GPS aufzeichnest (z. B. Laufen, Radfahren): die Strecke als Koordinaten, Höhe und Zeitpunkte, daraus Karte, Distanz und Pace. Mit deiner Erlaubnis läuft die Aufzeichnung auch im Hintergrund weiter, also wenn Core geschlossen oder der Bildschirm aus ist – aber nur, solange die Aktivität läuft. Auf Android zeigt dann eine Benachrichtigung, dass aufgezeichnet wird. Die Standortdaten bleiben auf deinem Gerät und werden nicht weitergegeben.</li>
+      <li><strong>Puls vom Pulsmesser oder der Apple Watch</strong> – nur wenn du einen Bluetooth-Pulsmesser verbindest oder die Apple Watch nutzt: deine Herzfrequenz während eines Trainings.</li>
+      <li><strong>Apple Health bzw. Health Connect</strong> – nur wenn du die Verbindung in Core einschaltest und den Zugriff freigibst, siehe unten.</li>
     </ul>
-    <p>Es werden <strong>keine</strong> Geräte-IDs, Werbe-IDs, Kontakte, Telefonnummern oder vergleichbare Informationen erfasst. Standortdaten entstehen nur bei einer GPS-Aufzeichnung wie oben beschrieben und verlassen das Gerät nicht.</p>
+    <h3>Apple Health und Health Connect</h3>
+    <p>Die Verbindung ist freiwillig und standardmäßig aus. Du entscheidest im Freigabe-Dialog des Betriebssystems, welche Daten Core bekommt. Core funktioniert auch ohne.</p>
+    <ul>
+      <li><strong>Core liest:</strong> Trainings samt Distanz, aktiv verbrannten Kalorien und Route, Herzfrequenz, Ruhepuls, Herzfrequenzvariabilität, Schlaf und Schlafphasen, Schritte, Sauerstoffsättigung, Atemfrequenz und VO2max, auf iOS auch die Pulserholung.</li>
+      <li><strong>Wofür:</strong> um dir Trainings von anderen Geräten im Tagebuch zu zeigen und um Tagesverlauf, Vergleiche und Statistiken anzuzeigen. Core stellt keine Diagnosen und ersetzt keinen ärztlichen Rat.</li>
+      <li><strong>Core schreibt:</strong> nur deine eigenen Core-Trainings mit Dauer, Distanz, Kalorien und Route, auf iOS auch mit Puls.</li>
+      <li><strong>Ältere Daten und Hintergrund:</strong> Mit deiner Erlaubnis liest Core auch ältere Werte, damit Verläufe nicht bei null beginnen, und gleicht neue Werte im Hintergrund ab. Auch das passiert nur auf deinem Gerät.</li>
+    </ul>
+    <p>Gesundheitsdaten werden <strong>nicht</strong> an uns oder Dritte übertragen, nicht verkauft und nicht für Werbung verwendet. Sie sind nur dann Teil einer Sicherung, wenn du das Geräte-Backup deines Betriebssystems nutzt oder selbst eine Backup-Datei exportierst (Punkt 5). Du kannst die Freigabe jederzeit in Apple Health bzw. Health Connect zurücknehmen und die übernommenen Daten in Core unter <em>Ich → Apple Health</em> bzw. <em>Ich → Health Connect</em> löschen.</p>
+    <p>Es werden <strong>keine</strong> Geräte-IDs, Werbe-IDs, Kontakte, Telefonnummern oder vergleichbare Informationen erfasst. Standortdaten entstehen nur bei einer GPS-Aufzeichnung oder kommen als Route eines übernommenen Trainings dazu, und Core überträgt sie nicht an Server.</p>
   </div>
 
   <div class="card">
@@ -79,7 +90,7 @@
     <p>Soweit überhaupt eine Verarbeitung im Sinne der DSGVO vorliegt – die Daten verlassen dein Gerät nicht – stützt sich diese auf:</p>
     <ul>
       <li><strong>Art. 6 Abs. 1 lit. b DSGVO</strong> – Erfüllung des Vertrages zur Bereitstellung der App-Funktionen, die du aktiv nutzt.</li>
-      <li><strong>Art. 9 Abs. 2 lit. a DSGVO</strong> – ausdrückliche Einwilligung für Gesundheits-bezogene Daten (Trainings-, Hydration-, Supplements-Daten), die du durch die Nutzung der entsprechenden Bereiche erteilst.</li>
+      <li><strong>Art. 9 Abs. 2 lit. a DSGVO</strong> – ausdrückliche Einwilligung für Gesundheits-bezogene Daten (Trainings-, Hydration-, Supplements-Daten sowie Werte aus Apple Health, Health Connect und von Pulsmessern), die du durch die Nutzung der entsprechenden Bereiche bzw. durch die Freigabe erteilst. Du kannst sie jederzeit widerrufen.</li>
     </ul>
   </div>
 
@@ -165,7 +176,7 @@
     <p>Diese Datenschutzerklärung kann angepasst werden, wenn sich die App ändert oder rechtliche Anforderungen das verlangen. Die jeweils aktuelle Fassung ist hier auf dieser Seite einsehbar.</p>
   </div>
 
-  <p class="meta">Stand: 26. November 2026</p>
+  <p class="meta">Stand: 29. Dezember 2026</p>
 </main>
 </body>
 </html>
